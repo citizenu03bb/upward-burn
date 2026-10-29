@@ -1,0 +1,7 @@
+{
+  "name": "Upward Burn",
+  "description": "Custom bottom-to-top fire window exit animation for ddterm",
+  "uuid": "upward-burn@pat.local",
+  "shell-version": ["50", "50.1", "51"],
+  "version": 1
+}
