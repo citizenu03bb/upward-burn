@@ -20,13 +20,13 @@ A GNOME Shell extension that adds a snappy bottom-to-top fire exit animation spe
 Symlink this directory to GNOME Shell's extensions directory:
 
 ```bash
-ln -s "$(pwd)" ~/.local/share/gnome-shell/extensions/upward-burn@pat.local
+ln -s "$(pwd)" ~/.local/share/gnome-shell/extensions/upward-burn@citizenu03bb.github.io
 ```
 
 Enable the extension:
 
 ```bash
-gnome-extensions enable upward-burn@pat.local
+gnome-extensions enable upward-burn@citizenu03bb.github.io
 ```
 
 Note: On Wayland, changes to imported JavaScript modules require a session restart (log out and log back in) to clear GJS's in-memory module cache.
